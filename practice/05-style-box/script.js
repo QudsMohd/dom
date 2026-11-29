@@ -9,3 +9,9 @@
 // The box has a "tomato" background, "white" text, font size "24px" and width "200px".
 
 // your code
+const boxx = document.getElementById('box');
+boxx.style.backgroundColor = "tomato";
+boxx.style.fontSize = "24px";  
+boxx.style.width = "200px";
+boxx.style.color = "white";
+

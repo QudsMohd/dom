@@ -17,3 +17,26 @@ const images = [
 ];
 
 // your code
+const imgg= document.getElementById('photo');
+const positionn =  document.getElementById('position');
+const btn =  document.getElementById('next');
+
+let imgIndex=0;
+
+function updateImg(src,alt) {
+  imgg.src= src;
+  imgg.alt = alt; 
+}
+
+function goNext() {
+  imgIndex++;
+
+  if (imgIndex> images.length - 1) {
+    imgIndex = 0; 
+  }
+
+  positionn.textContent = `${imgIndex +1}/ ${images.length}`;
+  updateImg(images[imgIndex].src, images[imgIndex].alt);
+
+}
+ btn.addEventListener("click", goNext);

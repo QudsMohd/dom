@@ -9,3 +9,6 @@
 // After the click it shows "Hello, student!".
 
 // your code
+const btn = document.getElementById('hello-btn');
+const messagee= document.getElementById('message');
+btn.addEventListener("click", ()=> messagee.textContent = "Hello, student!");

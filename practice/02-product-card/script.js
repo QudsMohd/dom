@@ -11,3 +11,11 @@
 const product = { name: "Keyboard", price: 12, stock: 5 };
 
 // your code
+const pName = document.querySelector('.name');
+pName.textContent = `${product.name}`;
+
+const pPrice = document.querySelector('.price');
+pPrice.textContent = `${product.price} OMR`;
+
+const pStock = document.querySelector('.stock');
+pStock.textContent = `${product.stock}`;
