@@ -10,3 +10,27 @@
 // Click again: 10 likes, button "Like".
 
 // your code
+const btn = document.getElementById("like-btn");
+const likes = document.getElementById("likes");
+
+let number = 10;
+
+btn.addEventListener("click", () => {
+
+    if (btn.classList.contains("liked")) {
+
+        number--;
+        btn.classList.remove("liked");
+        btn.textContent = "Like";
+
+    } else {
+
+        number++;
+        btn.classList.add("liked");
+        btn.textContent = "Liked";
+
+    }
+
+    likes.textContent = number;
+
+});

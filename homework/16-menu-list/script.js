@@ -16,3 +16,14 @@ const dishes = [
 ];
 
 // your code
+const cards = document.querySelectorAll(".card");
+
+for (let i = 0; i < dishes.length; i++) {
+
+    cards[i].textContent = `${dishes[i].name} - ${dishes[i].price} OMR`;
+
+    if (dishes[i].available === false) {
+        cards[i].classList.add("sold-out");
+    }
+
+}
